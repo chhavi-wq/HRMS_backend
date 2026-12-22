@@ -1,0 +1,6 @@
+ALTER TABLE employees
+ADD COLUMN first_name VARCHAR(100),
+ADD COLUMN last_name VARCHAR(100),
+ADD COLUMN dob DATE,
+ADD COLUMN gender VARCHAR(20),
+ADD COLUMN blood_group VARCHAR(10);
