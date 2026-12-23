@@ -9,6 +9,7 @@ RUN CGO_ENABLED=0 go build -o server .
 
 FROM alpine:latest
 WORKDIR /app
+RUN apk add --no-cache ca-certificates
 COPY --from=build /app/server .
 USER nobody
 EXPOSE 8080
